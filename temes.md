@@ -25,6 +25,7 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 - Comment s'éclairait-on la nuit avant l'électricité ? → « S'éclairer au Moyen Âge » (Troyes, 1398, Charles VI; chandelière de suif, lluna i campanes, foc de la llar i foguer, cera i Chandeleur, llums d'oli, joncs, torxes i llanternes de banya, couvre-feu i guet, vetllades, llàntia del santuari i matines, primer i segon son) — programat 30/11
 - La vie d'un apprenti dans une guilde médiévale → « Apprenti au Moyen Âge » (París prop de les Halles, 1268, Sant Lluís i Livre des métiers d'Étienne Boileau; marché davant testimonis, casa del mestre, primers mesos, sabata «retournée» i cerres de senglar, treball de dia i jurats, confraria de sant Crespí, festes i Lendit, fugues, valet i mestratge) — programat 01/12
 - Pourquoi vous ne survivriez pas à la Révolution française au quotidien → « Survivre à la Révolution française » (faubourg Saint-Antoine, 1789–1795; pa i cues, cahiers i Bastilla, diaris llegits en veu alta, cocarda i bonnet rouge, secció i guàrdia nacional, assignats, maximum i carta de pa, calendari republicà i metre, Federació i Ésser suprem, guerra i Terror) — programat 02/12
+- Les marchés et les foires de Champagne → « Survivre aux foires de Champagne » (Provins, foire de mai 1278, Pierre drapier d'Arras; cicle de les sis fires, ville haute i caves, conduit i gardes des foires, drap i aune, Llombards i avoir de poids, canvistes i denier provinois, compensació i lettres de foire, tavernes, joglars i rosa de Provins, declivi) — programat 03/12
 
 ## Pendents (en ordre)
-1. Les marchés et les foires de Champagne
+(cap — cal afegir temes nous)
