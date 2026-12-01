@@ -26,6 +26,12 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 - La vie d'un apprenti dans une guilde médiévale → « Apprenti au Moyen Âge » (París prop de les Halles, 1268, Sant Lluís i Livre des métiers d'Étienne Boileau; marché davant testimonis, casa del mestre, primers mesos, sabata «retournée» i cerres de senglar, treball de dia i jurats, confraria de sant Crespí, festes i Lendit, fugues, valet i mestratge) — programat 01/12
 - Pourquoi vous ne survivriez pas à la Révolution française au quotidien → « Survivre à la Révolution française » (faubourg Saint-Antoine, 1789–1795; pa i cues, cahiers i Bastilla, diaris llegits en veu alta, cocarda i bonnet rouge, secció i guàrdia nacional, assignats, maximum i carta de pa, calendari republicà i metre, Federació i Ésser suprem, guerra i Terror) — programat 02/12
 - Les marchés et les foires de Champagne → « Survivre aux foires de Champagne » (Provins, foire de mai 1278, Pierre drapier d'Arras; cicle de les sis fires, ville haute i caves, conduit i gardes des foires, drap i aune, Llombards i avoir de poids, canvistes i denier provinois, compensació i lettres de foire, tavernes, joglars i rosa de Provins, declivi) — programat 03/12
+- Bâtir une cathédrale (tema nou triat per la rutina, la llista de pendents era buida) → « Bâtir une cathédrale au Moyen Âge » (Chartres, estiu 1210, Jehan tailleur de pierre; incendi de 1194 i sainte Chemise, quêtes i chanoines, carrera de Berchères i charrettes, loge, laie, gabarits i marques de tâcheron, maître d'œuvre anònim i geometria, Villard de Honnecourt, échafaudages, roue à écureuil, cintres i arcs-boutants, verriers i bleu de Chartres, vitralls dels oficis, Belle Verrière, jornada, pelegrins i laberint, hivern i murs coberts de palla, consagració 1260) — programat 04/12
 
 ## Pendents (en ordre)
-(cap — cal afegir temes nous)
+(proposats per la rutina el 01/12; l'Àlex els pot reordenar o canviar)
+1. Survivre à la peste noire (1348)
+2. Noël au Moyen Âge (les douze jours, de Noël à l'Épiphanie)
+3. Survivre dans l'Athènes antique (Périclès)
+4. Copier un livre au Moyen Âge (scriptorium, parchemin, enluminure)
+5. Survivre à la cour de Versailles (Louis XIV)
