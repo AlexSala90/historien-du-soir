@@ -27,11 +27,11 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 - Pourquoi vous ne survivriez pas à la Révolution française au quotidien → « Survivre à la Révolution française » (faubourg Saint-Antoine, 1789–1795; pa i cues, cahiers i Bastilla, diaris llegits en veu alta, cocarda i bonnet rouge, secció i guàrdia nacional, assignats, maximum i carta de pa, calendari republicà i metre, Federació i Ésser suprem, guerra i Terror) — programat 02/12
 - Les marchés et les foires de Champagne → « Survivre aux foires de Champagne » (Provins, foire de mai 1278, Pierre drapier d'Arras; cicle de les sis fires, ville haute i caves, conduit i gardes des foires, drap i aune, Llombards i avoir de poids, canvistes i denier provinois, compensació i lettres de foire, tavernes, joglars i rosa de Provins, declivi) — programat 03/12
 - Bâtir une cathédrale (tema nou triat per la rutina, la llista de pendents era buida) → « Bâtir une cathédrale au Moyen Âge » (Chartres, estiu 1210, Jehan tailleur de pierre; incendi de 1194 i sainte Chemise, quêtes i chanoines, carrera de Berchères i charrettes, loge, laie, gabarits i marques de tâcheron, maître d'œuvre anònim i geometria, Villard de Honnecourt, échafaudages, roue à écureuil, cintres i arcs-boutants, verriers i bleu de Chartres, vitralls dels oficis, Belle Verrière, jornada, pelegrins i laberint, hivern i murs coberts de palla, consagració 1260) — programat 04/12
+- Survivre à la peste noire (1348) → « Survivre à la peste noire » (Avignon, gener–octubre 1348, Clément VI; Bertrand aprenent d'apotecari; galeres de Caffa, Messina i Marsella, formes descrites per Guy de Chauliac, conjunció de 1345 i miasmes, Yersinia pestis i ADN antic, herbes, vinagre, pomes de senteur i teriaca, metge-ocell anacrònic, cito longe tarde, el papa entre dos focs i compra d'Avinyó, notaris i testaments, processons, flagel·lants, butlles que protegeixen els jueus, Hôtel-Dieu i els que es queden, salaris, quarantena de Ragusa, retorns de 1361) — programat 05/12
 
 ## Pendents (en ordre)
 (proposats per la rutina el 01/12; l'Àlex els pot reordenar o canviar)
-1. Survivre à la peste noire (1348)
-2. Noël au Moyen Âge (les douze jours, de Noël à l'Épiphanie)
-3. Survivre dans l'Athènes antique (Périclès)
-4. Copier un livre au Moyen Âge (scriptorium, parchemin, enluminure)
-5. Survivre à la cour de Versailles (Louis XIV)
+1. Noël au Moyen Âge (les douze jours, de Noël à l'Épiphanie)
+2. Survivre dans l'Athènes antique (Périclès)
+3. Copier un livre au Moyen Âge (scriptorium, parchemin, enluminure)
+4. Survivre à la cour de Versailles (Louis XIV)
