@@ -47,7 +47,10 @@ async def tts_one(text, mp3, sem):
                 await c.save(str(mp3), str(mp3.with_suffix(".json")))  # temps de cada frase (subtítols)
                 d = dur(mp3)
                 cps = len(text) / d if d else 0
-                if 11 <= cps <= 17.5:
+                # Els trossos curts amb moltes frases breus (pauses) surten més lents:
+                # el 18/12 un tros de 171 caràcters va donar 10.6 c/s tres vegades.
+                low = 9 if len(text) < 500 else 11
+                if low <= cps <= 17.5:
                     return d, cps
                 print(f"  {mp3.name}: velocitat estranya {cps:.1f} c/s, regenero ({attempt})")
             except Exception as e:  # noqa: BLE001
