@@ -1,8 +1,8 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
-diffusers
-transformers
-accelerate
+torch==2.15.0  # 2.16 trenca diffusers 0.43 (torch.jit.script), 17/12
+diffusers==0.43.0
+transformers==5.27.1
+accelerate==1.16.0
 edge-tts
 opencv-python-headless
 pillow
