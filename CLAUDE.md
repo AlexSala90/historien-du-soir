@@ -19,7 +19,7 @@ Canal YouTube en francès d'« histoire pour dormir ». Un vídeo cada dia a les
 - Descripció: comença « Installez-vous confortablement. Ce soir, nous… ». 3 hashtags (#histoirepourdormir #moyenage + temàtic).
 - 6 prompts d'imatge per secció, en anglès, escena concreta. Sense «Paris» ni «winter» en interiors; evita objectes moderns (fanals, teteres, vidres).
 - Miniatura (actualitzada 18/11): una cara en primer pla il·luminada per una espelma (càlid) sobre un fons de nit blau (fred); text de **2 o 3 paraules** com a màxim, molt gran, que **completi el títol sense repetir-lo** (« −20 °C AU LIT », « 1347 », « AUCUN BRUIT », « SANS FEU ? »). El codi hi posa l'espelma petita de marca i deixa buida la cantonada de baix a la dreta (durada). Si l'episodi és una continuació, `label: "PARTIE 2"`.
-- `publish_at`: l'endemà del darrer vídeo programat, 19:00 Andorra (18:00Z a l'hivern, 17:00Z a l'estiu).
+- `publish_at`: l'endemà del darrer vídeo programat, 19:00 Andorra (18:00Z a l'hivern, 17:00Z a l'estiu). **No comptis** els episodis de «Dormir avec la Bible» (vegeu més avall): van a part i no ocupen el dia del vídeo d'història.
 - Actualitza `temes.md` (mou el tema a «Publicats o ja fets») al mateix commit.
 
 ## Format d'episode.json
@@ -60,3 +60,11 @@ Cada vídeo es puja amb el títol i la descripció també en castellà i anglès
 - `section_titles`: exactament 10, en el mateix ordre.
 - Els subtítols es tradueixen sols al workflow (Helsinki-NLP opus-mt, fr→en i fr→en→es) a partir dels temps reals de cada frase. Queden també als artefactes «control» (`subs_*.srt`, `localizations.json`).
 - Pujar subtítols requereix el permís `youtube.force-ssl`: si el registre diu que falta, torna a executar `authorize.py` (amb el compte del canal) i actualitza `YT_REFRESH_TOKEN`. Després, `python3 run.py languages WORKDIR` els torna a pujar.
+
+## Dormir avec la Bible (des del 20/12/2026)
+Decisió de l'Àlex: els vídeos bíblics no tenen canal propi, es publiquen en aquest canal dins la llista pública **«Dormir avec la Bible»**. No els fa la rutina diària.
+- `"playlist": "Dormir avec la Bible"` a l'`episode.json`; la publicació ja l'hi afegeix.
+- Text bíblic: sempre **Louis Segond 1910** (domini públic), copiat exacte (api.getbible.net/v2/ls1910/LLIBRE.json); només es treuen les marques «Pause». Entre lectures, narració breu amb context històric acceptat (atribucions «la tradition attribue…»). To documental tranquil, no sermó.
+- Mateix format tècnic: 10 seccions, 35–45 mil caràcters, tancament fix, miniatura amb cara (pastor, pelegrí…; mai Jesús ni Déu), localitzacions es/en.
+- Títol: « Dormir avec la Bible : … | Histoire pour dormir » + 1 emoji. Hashtags #histoirepourdormir #bible + temàtic.
+- Llista de propostes: document d'estudi (https://claude.ai/code/artifact/47640081-8a00-4d37-b644-11b6fda214c1), «Primers 10 vídeos».
