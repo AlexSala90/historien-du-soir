@@ -48,6 +48,8 @@ for name, desc in cfg["playlists"].items():
             "snippet": {"title": name, "description": desc, "defaultLanguage": "fr"},
             "status": {"privacyStatus": "public"}}).execute()["id"]
         print(f"Llista creada: «{name}» https://www.youtube.com/playlist?list={pid}")
+        pids[name], items[name] = pid, []  # acabada de crear: buida (i l'API encara no la troba)
+        continue
     pids[name] = pid
     items[name], req = [], yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50)
     while req:
