@@ -58,6 +58,8 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 - Être bateleur au Moyen Âge → « Être jongleur au Moyen Âge » (de París a Arràs, 30 d'abril–juny 1280, Philippe III; Gautier, la filla Aélis, l'aprenent Perrin de 16 anys i el mico Prudence (ficticis); Petit-Pont i «monnaie de singe» (origen incert), rue aux Jongleurs, Rutebeuf; viella, bordó, Jérôme de Moravie, Jean de Grouchy; chansons de geste, laisses, Roland, Huon de Bordeaux; robes regalades, Colin Muset; pomes, Matilda Makejoy, els tres germans armenis de Joinville; noces al castell, Sant Lluís; Thomas de Chobham, Tomàs d'Aquino, saint Pierre et le jongleur, Tombeur de Notre-Dame; Adam de la Halle, sainte Chandelle i registre de la confraria d'Arràs; conclusió: estatuts de 1321, Saint-Julien des Ménétriers i Fleurie) — programat 02/01
 
 - Survivre dans l'Alexandrie des Ptolémées → « Survivre dans l'Alexandrie antique » (fi d'estiu 250 aC–fi d'estiu 249 aC, Ptolemeu II; Démô vídua de Cos de 58 anys, el fill Philon encolador de papir, Taÿs, Nikô de 8 anys i el copista Hermias (ficticis); llibre confiscat «provenant des navires» (Galè, probablement sota Ptolemeu III); farina d'Alexandre (llegenda), vent etesi, cinc barris-lletra, cisternes; matrimonis mixtos, cervesa, oli de ricí i reglament del 259; fabricació i encolat del papir, Posidip en una mòmia; Heptastadi, Eunostos, duana, canvi de moneda, Far (~100 m, estimat) i Homer; Mouseîon, «volière des Muses», Callimaque i les Taules, xifres incertes; Ctésibios, rellotge d'aigua, orgue i seguici; llac Maréotis, fulles de lotus, Zénon i els nodridors de gats; festa d'Arsinoé amb altars de sorra (data discutida), Teòcrit, Septuaginta; conclusió: còpia amb els punts, fi lenta de la Biblioteca, blocs del 1994, Eratòstenes) — programat 03/01
+- Être tisserand au Moyen Âge → « Être tisserand au Moyen Âge » (Gand, setembre 1333–març 1334; Josse aprenent de 17 anys (fictici), noms de Cyprien, Katherine, Cécile, Elyas, Colard, Conrad i François manllevats del Livre des métiers de Bruges; ~60.000 hab. (estimació); llana anglesa, canal de la Lieve, béguines i text de 1328, batuda amb vares; guède, cuba i oxidació, «ongles bleus» (origen incert), alun, kermès; pintes, quenouille vs rouet; ~2000 fils, teler ample de dos teixidors, Ypres 1363 (cremat 1914); campana dels foulons 1324, Roland i beffroi inacabat (drac 1377), Jean Kempe 1331; foulage amb els peus 3–5 dies, −50 % de superfície; rames, chardon, forces; inspecció, sceau de plomb, Novgorod; conclusió: Bijloke, embargament anglès de 1336) — programat 04/01
+
 ## Pendents (en ordre)
 (proposats per la rutina el 01/12; l'Àlex els pot reordenar o canviar)
 (afegits per la rutina el 05/12)
@@ -72,8 +74,10 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 (afegits per la rutina el 25/12)
 (afegits per la rutina el 27/12)
 (afegits per la rutina el 29/12)
-20. Être tisserand au Moyen Âge (Gand o Bruges, ~1330; llana, telers, tints, campana del treball)
 21. Survivre dans le Tombouctou de Mansa Moussa (~1330; sal, or, caravanes, manuscrits, riu Níger)
 (afegits per la rutina el 30/12)
 22. Être boulanger au Moyen Âge (~1350; forn, pa blanc i pa bis, pes i preu, nit, llevat)
 23. Survivre à Carthage (~250 aC; ports, porpra, mercats, cases altes, navegants)
+(afegits per la rutina el 01/01)
+24. Être apiculteur au Moyen Âge (~1300; mel, cera, ruscos de palla, eixams, bosc)
+25. Survivre dans la Florence des Médicis (~1470; tallers, mercat, banquers, cúpula, festes)
