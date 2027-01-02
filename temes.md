@@ -59,6 +59,7 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 
 - Survivre dans l'Alexandrie des Ptolémées → « Survivre dans l'Alexandrie antique » (fi d'estiu 250 aC–fi d'estiu 249 aC, Ptolemeu II; Démô vídua de Cos de 58 anys, el fill Philon encolador de papir, Taÿs, Nikô de 8 anys i el copista Hermias (ficticis); llibre confiscat «provenant des navires» (Galè, probablement sota Ptolemeu III); farina d'Alexandre (llegenda), vent etesi, cinc barris-lletra, cisternes; matrimonis mixtos, cervesa, oli de ricí i reglament del 259; fabricació i encolat del papir, Posidip en una mòmia; Heptastadi, Eunostos, duana, canvi de moneda, Far (~100 m, estimat) i Homer; Mouseîon, «volière des Muses», Callimaque i les Taules, xifres incertes; Ctésibios, rellotge d'aigua, orgue i seguici; llac Maréotis, fulles de lotus, Zénon i els nodridors de gats; festa d'Arsinoé amb altars de sorra (data discutida), Teòcrit, Septuaginta; conclusió: còpia amb els punts, fi lenta de la Biblioteca, blocs del 1994, Eratòstenes) — programat 03/01
 - Être tisserand au Moyen Âge → « Être tisserand au Moyen Âge » (Gand, setembre 1333–març 1334; Josse aprenent de 17 anys (fictici), noms de Cyprien, Katherine, Cécile, Elyas, Colard, Conrad i François manllevats del Livre des métiers de Bruges; ~60.000 hab. (estimació); llana anglesa, canal de la Lieve, béguines i text de 1328, batuda amb vares; guède, cuba i oxidació, «ongles bleus» (origen incert), alun, kermès; pintes, quenouille vs rouet; ~2000 fils, teler ample de dos teixidors, Ypres 1363 (cremat 1914); campana dels foulons 1324, Roland i beffroi inacabat (drac 1377), Jean Kempe 1331; foulage amb els peus 3–5 dies, −50 % de superfície; rames, chardon, forces; inspecció, sceau de plomb, Novgorod; conclusió: Bijloke, embargament anglès de 1336) — programat 04/01
+- Survivre dans le Tombouctou de Mansa Moussa → « Survivre à Tombouctou en 1330 » (desembre 1330–febrer 1331 i un hivern posterior; Kadidia, el fill Bakary quedat al Caire, l'escolar Issa, el guia Yahya, el piroguier Faran, el maçon Alfa i la cantaire Sira (ficticis), al-Sahili «la Petite Casserole» (real); nom de la ciutat (origen incert), takshif i germans Maqqari, Ibn Battûta; cases de sal de Teghazza i esclaus, preus de la sal, cauris, pols d'or del Bouré i Bambouk; planxes d'escola, fa/qaf magrebí vs oriental («paroles»/«fèves»); crua tardana del Níger, Kabara, Djenné, hipopòtams; banco, Djingareyber ~1327 i dubte sobre l'arquitecte; pelegrinatge de 1324 segons al-Umari, deutes, atles català; foul i bany del Caire; manuscrits i 2012; conclusió: l'escombra) — programat 05/01
 
 ## Pendents (en ordre)
 (proposats per la rutina el 01/12; l'Àlex els pot reordenar o canviar)
@@ -73,8 +74,6 @@ Regla: no repetir cap tema publicat, programat ni privat. Abans de triar, llista
 (afegits per la rutina el 23/12)
 (afegits per la rutina el 25/12)
 (afegits per la rutina el 27/12)
-(afegits per la rutina el 29/12)
-21. Survivre dans le Tombouctou de Mansa Moussa (~1330; sal, or, caravanes, manuscrits, riu Níger)
 (afegits per la rutina el 30/12)
 22. Être boulanger au Moyen Âge (~1350; forn, pa blanc i pa bis, pes i preu, nit, llevat)
 23. Survivre à Carthage (~250 aC; ports, porpra, mercats, cases altes, navegants)
